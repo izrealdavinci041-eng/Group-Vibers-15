@@ -1,30 +1,30 @@
-function getMonthName(monthNumber) {
-    if (monthNumber === 1) {
+function getMonthName(MonthNumber) {
+    if (MonthNumber === 1) {
         return "January";
-    } else if (monthNumber === 2) {
+    } else if (MonthNumber === 2) {
         return "February";
-    } else if (monthNumber === 3) {
+    } else if (MonthNumber === 3) {
         return "March";
-    } else if (monthNumber === 4) {
+    } else if (MonthNumber === 4) {
         return "April";
-    } else if (monthNumber === 5) {
+    } else if (MonthNumber === 5) {
         return "May";
-    } else if (monthNumber === 6) {
+    } else if (MonthNumber === 6) {
         return "June";
-    } else if (monthNumber === 7) {
+    } else if (MonthNumber === 7) {
         return "July";
-    } else if (monthNumber === 8) {
+    } else if (MonthNumber === 8) {
         return "August";
-    } else if (monthNumber === 9) {
+    } else if (MonthNumber === 9) {
         return "September";
-    } else if (monthNumber === 10) {
+    } else if (MonthNumber === 10) {
         return "October";
-    } else if (monthNumber === 11) {
+    } else if (MonthNumber === 11) {
         return "November";
-    } else if (monthNumber === 12) {
+    } else if (MonthNumber === 12) {
         return "December";
     } else {
-        return "Invalid month number";
+        return "Invalid Month number";
     }           
 }
 module.exports = getMonthName;
